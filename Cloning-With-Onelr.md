@@ -5,6 +5,8 @@
 ## What's new?
 **You can now clone, initialize and configure your repositories with a single command line**
 
+![Screenshot_20221125-160330](https://user-images.githubusercontent.com/34632702/204017799-78d98a00-f59e-4f0a-8341-51ffdff67014.png)
+
 ```E.g git clone, git init  and git config```
 
 But now, simply!
