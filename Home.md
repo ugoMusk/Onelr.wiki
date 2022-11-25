@@ -4,6 +4,6 @@
 
 ## What's new?
 **You can now clone, initialize and config your repositories with a single command line**
-![gclone](https://drive.google.com/file/d/1HahOxoaRASmqjKEbBksbblBsyDbRBWmV/view?usp=drivesdk)
+
 
 
