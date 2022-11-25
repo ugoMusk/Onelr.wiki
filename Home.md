@@ -5,5 +5,6 @@
 ## What's new?
 **You can now clone, initialize and config your repositories with a single command line**
 
+![gclone]([url=https://ibb.co/WvrBnpz][img]https://i.ibb.co/WvrBnpz/Screenshot-20221125-160330.png[/img][/url])
 
 
