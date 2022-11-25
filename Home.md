@@ -3,8 +3,14 @@
 `Onelr is getting better and could help make your experience with git less daunting! Or should we say less intimidating?`
 
 ## What's new?
-**You can now clone, initialize and config your repositories with a single command line**
+**You can now clone, initialize and configure your repositories with a single command line**
 
-![gclone]([url=https://ibb.co/WvrBnpz][img]https://i.ibb.co/WvrBnpz/Screenshot-20221125-160330.png[/img][/url])
+```E.g git clone, git init  and git config```
 
+But now, simply!
 
+```gclone```
+
+And everything thing gets automatically set for you at the background.
+
+`Onelr thinks, multiple and or repetitive tasks don't have to be hectic. This is why we believe in automation. We hope you would find this update helpful! 😎`
